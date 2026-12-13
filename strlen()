@@ -1,0 +1,10 @@
+#include<stdio.h>
+#include<string.h>
+void main()
+{
+char a[10]="Madhav";
+int length;
+scanf("%d",&length);
+length=strlen(a);
+printf("length of string:%d",length);
+}
