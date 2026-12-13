@@ -1,0 +1,12 @@
+#include<stdio.h>
+#include<string.h>
+void main()
+{
+char a[10]="Madhav";
+char b[10]="Charan";
+printf("original a:%s",a);
+printf("\noriginal b:%s",b);
+strcat(a,b);
+printf("\nafter a:%s",a);
+printf("\nafter b:%s",b);
+}
