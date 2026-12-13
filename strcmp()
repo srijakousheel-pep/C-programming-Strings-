@@ -1,0 +1,13 @@
+#include<stdio.h>
+#include<string.h>
+void main()
+{
+char a[10]="Madhav";
+char b[10]="Charan";
+int result;
+result=strcmp(a,b);
+if(result==0)
+printf("strjngs are equal");
+else
+printf("strings are not equal");
+}
